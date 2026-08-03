@@ -1,6 +1,5 @@
 ## Bem-vindo ao meu perfil profissional
 
-Transformo processos manuais em fluxos automatizados, conecto sistemas através de APIs e desenvolvo soluções que aumentam produtividade, escalabilidade e eficiência operacional.
 Apaixonado por tecnologia, inovação e melhoria contínua, estou sempre em busca de novos desafios, conexões estratégicas e projetos que gerem impacto real nos negócios.
 
 
